@@ -1,8 +1,7 @@
 // Mahara STAGING runtime config. Points at the staging Supabase project only.
-// Fill supabaseUrl / supabaseAnonKey from the staging project (Project settings > API).
 window.MAHARA_CONFIG = {
-  supabaseUrl: '',
-  supabaseAnonKey: '',
+  supabaseUrl: 'https://tbgrifayhhmwlkfthwtr.supabase.co',
+  supabaseAnonKey: 'sb_publishable_o7C8iDHDRL6pZDFamlws-Q_-6R1nZr3',
   aiEnabled: false,
   staging: true
 };
